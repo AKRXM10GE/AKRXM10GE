@@ -1,64 +1,83 @@
 # Hey, I'm AKRXM10GE 👋
 
-### Software Developer | Computer Science Student
+### Junior Software Developer | Computer Science Student
 
-I build digital products, develop modern applications, and explore the intersection of software engineering and artificial intelligence.
+I'm a junior developer and Computer Science student passionate about technology, software development, and continuous learning.
 
-Passionate about turning ideas into practical solutions through clean code, modern technologies, and continuous learning.
+I'm particularly interested in Artificial Intelligence, Machine Learning, and modern software engineering. I enjoy exploring new technologies, experimenting with ideas, and building projects that help me grow as a developer.
 
 ---
 
 ## About Me
 
-- Software developer passionate about building real-world applications.
-- Interested in Full-Stack Development, Mobile Development, and AI.
-- Exploring Machine Learning and intelligent systems.
-- Focused on software architecture, problem-solving, and continuous improvement.
-- Always learning and building something new.
+- 🎓 Computer Science student currently developing my technical skills.
+- 💻 Junior Software Developer passionate about building applications.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🌐 Exploring Full-Stack and Mobile Development.
+- 🧠 Curious about algorithms, problem-solving, and software architecture.
+- 🚀 Learning by building real-world projects and experimenting with new technologies.
+- 📚 Always looking for opportunities to learn, improve, and grow.
 
 ---
-
 
 ## Tech Stack & Tools
 
 ### Programming Languages
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,javascript,dart,html,css" />
 </p>
 
 ### Frontend Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite" />
 </p>
 
 ### Backend Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=django,flask" />
 </p>
 
 ### Mobile Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter" />
 </p>
 
 ### Databases
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mysql" />
 </p>
 
 ### Tools & Platforms
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
+---
+
+## Areas of Interest
+
+- Artificial Intelligence (AI)
+- Machine Learning & Deep Learning
+- Natural Language Processing (NLP)
+- Full-Stack Web Development
+- Mobile Application Development
+- Software Engineering
+
+---
 
 ## Featured Projects
 
 ### 🚗 [DepanneGo](https://github.com/AKRXM10GE/DEPANNE_GO)
 
-**On-Demand Roadside Assistance Platform**
+**Roadside Assistance Platform**
 
-A digital platform designed to connect drivers with mechanics and roadside assistance providers across Algeria.
+A platform designed to connect drivers with mechanics and roadside assistance providers across Algeria.
 
 `Django` `React` `PostgreSQL`
 
@@ -66,7 +85,7 @@ A digital platform designed to connect drivers with mechanics and roadside assis
 
 **AI-Powered Multi-Agent System**
 
-An intelligent system that detects fake news, identifies automated bot accounts, and supports evidence-based content moderation.
+A project exploring Machine Learning and Deep Learning for fake news detection, bot identification, and intelligent content moderation.
 
 `Python` `Machine Learning` `Deep Learning` `NLP`
 
@@ -74,7 +93,7 @@ An intelligent system that detects fake news, identifies automated bot accounts,
 
 **E-commerce Platform**
 
-A modern online shopping platform focused on watch discovery and e-commerce experiences.
+A web-based e-commerce project focused on watch discovery and online shopping experiences.
 
 `Flask` `MySQL` `Vite`
 
@@ -93,12 +112,13 @@ A modern online shopping platform focused on watch discovery and e-commerce expe
 
 ---
 
-## Current Focus
+## Currently Learning
 
-- Building scalable and maintainable applications.
-- Improving Full-Stack Development skills.
 - Exploring Artificial Intelligence and Machine Learning.
-- Developing innovative software solutions.
+- Improving my Python and software development skills.
+- Learning more about software architecture and clean code.
+- Exploring modern web and mobile technologies.
+- Improving my problem-solving and algorithmic thinking.
 
 ---
 
@@ -114,5 +134,11 @@ A modern online shopping platform focused on watch discovery and e-commerce expe
 </p>
 
 <p align="center">
-  <i>Feel free to reach out for collaborations, opportunities, or tech discussions.</i>
+  Feel free to reach out for collaborations, learning opportunities, or tech discussions.
+</p>
+
+---
+
+<p align="center">
+  <i>"Every expert was once a beginner. Keep learning, keep building."</i>
 </p>
