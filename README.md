@@ -18,33 +18,41 @@ Passionate about turning ideas into practical solutions through clean code, mode
 
 ---
 
-## Tech Stack
+## Tech Stack & Tools
 
-**Languages**
+### Programming Languages
 
-Python · JavaScript · Dart · SQL
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,dart,html,css](https://skillicons.dev/icons?i=python,javascript,dart,html,css)" />
+\</p>
 
-**Frontend Development**
+### Frontend Development
 
-React · Vite · HTML5 · CSS3
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,vite](https://skillicons.dev/icons?i=react,vite)" /> \</p>
 
-**Backend Development**
+### Backend Development
 
-Django · Django REST Framework · Flask
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,flask](https://skillicons.dev/icons?i=django,flask)" />
+\</p>
 
-**Mobile Development**
+### Mobile Development
 
-Flutter
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter](https://skillicons.dev/icons?i=flutter)" />
+\</p>
 
-**Databases**
+### Databases
 
-PostgreSQL · MySQL
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
+\</p>
 
-**Tools**
+### Tools & Platforms
 
-Git · GitHub · VS Code · Postman
-
----
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
+\</p>
 
 ## Featured Projects
 
@@ -102,10 +110,11 @@ A modern online shopping platform focused on watch discovery and e-commerce expe
   <a href="https://github.com/AKRXM10GE">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="mailto:Akramguettache128@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
----
-
 <p align="center">
-  <b>Build. Learn. Innovate.</b>
+  <i>Feel free to reach out for collaborations, opportunities, or tech discussions.</i>
 </p>
