@@ -18,41 +18,39 @@ Passionate about turning ideas into practical solutions through clean code, mode
 
 ---
 
+
 ## Tech Stack & Tools
 
 ### Programming Languages
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,dart,html,css](https://skillicons.dev/icons?i=python,javascript,dart,html,css)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,dart,html,css" />
+</p>
 
 ### Frontend Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,vite](https://skillicons.dev/icons?i=react,vite)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite" />
+</p>
 
 ### Backend Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,flask](https://skillicons.dev/icons?i=django,flask)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,flask" />
+</p>
 
 ### Mobile Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter](https://skillicons.dev/icons?i=flutter)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter" />
+</p>
 
 ### Databases
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
 
 ### Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
 
 ## Featured Projects
 
